@@ -2,7 +2,7 @@ version: '3.9'
 
 services:
   wordpress:
-    image: wordpress:6.6.2-php8.2-apache
+    image: wordpress:php8.5-apache
     container_name: wordpress_${SITE_NAME}
     restart: unless-stopped
     ports:
